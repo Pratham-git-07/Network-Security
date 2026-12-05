@@ -1,0 +1,14 @@
+python-dotenv
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+ipykernel
+setuptools
+flask
+dill
+pymongo
+certifi
+mlflow
+# -e .

@@ -1,0 +1,36 @@
+# Virtual environments
+.nwsenv/
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Logs
+logs/
+*.log
+
+# Local MLflow
+mlruns/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# IDE
+.vscode/
+
+# Generated artifacts
+Artifacts/data_validation/
+Artifacts/validated/
+Artifacts/feature_store/
+Artifacts/ingested_data/
+Artifacts/transformed_object/
+network_data/Phishing_Data.csv
