@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Complete | Network Security</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #101114;
+            color: #f5f5f5;
+            font-family: Arial, sans-serif;
+            padding: 24px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 550px;
+            padding: 40px;
+            text-align: center;
+            background: #1a1b20;
+            border: 1px solid #33343b;
+            border-radius: 16px;
+        }
+
+        .success {
+            color: #75d69a;
+            font-size: 42px;
+        }
+
+        h1 {
+            margin-bottom: 12px;
+        }
+
+        p {
+            color: #aaa;
+            line-height: 1.6;
+        }
+
+        a {
+            display: block;
+            padding: 14px;
+            margin-top: 24px;
+            border-radius: 8px;
+            background: #d5aa52;
+            color: #151515;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        a:hover {
+            background: #e6bd70;
+        }
+
+        .back {
+            background: transparent;
+            border: 1px solid #555;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="success">✓</div>
+
+        <h1>Prediction Complete</h1>
+
+        <p>
+            Your uploaded dataset has been processed successfully.
+        </p>
+
+        <p>
+            Total records processed: <strong>{{ total_records }}</strong>
+        </p>
+
+        <a href="/download/{{ output_filename }}">
+            Download Output CSV
+        </a>
+
+        <a href="/" class="back">
+            Analyse Another File
+        </a>
+
+    </div>
+</body>
+</html>
